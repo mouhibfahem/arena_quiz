@@ -1,0 +1,10 @@
+Quelle est la formule de l'eau ?|H2O|Science|1|100|Deux hydrogènes, un oxygène
+Qui a découvert la pénicilline ?|Alexander Fleming|Science|3|200|Découverte en 1928
+Quel est l'organe le plus grand du corps humain ?|Peau|Science|2|150|Surface d'environ 2 m²
+Quelle particule est chargée négativement ?|Électron|Science|3|200|Découverte par J.J. Thomson en 1897
+Quel est le nombre de chromosomes chez l'humain ?|46|Science|3|200|23 paires
+Quelle est la planète rouge ?|Mars|Science|1|100|En raison de l'oxyde de fer
+Qui a proposé la théorie de la relativité ?|Einstein|Science|3|200|Publiée en 1905 et 1915
+Quel est le plus petit os du corps ?|Étrier|Science|4|300|Dans l'oreille moyenne
+Quelle est la vitesse du son dans l'air ?|343|Science|4|300|En m/s à 20°C
+Quel élément a le numéro atomique 1 ?|Hydrogène|Science|1|100|Le plus simple et le plus abondant

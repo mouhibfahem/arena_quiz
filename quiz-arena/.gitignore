@@ -1,0 +1,44 @@
+# Fichiers compilés
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+
+# Binaires
+server
+client
+quiz-arena-server
+quiz-arena-client
+bin/
+build/
+
+# Bases de données
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Doxygen
+docs/html/
+docs/latex/
+
+# Python cache
+__pycache__/
+*.pyc

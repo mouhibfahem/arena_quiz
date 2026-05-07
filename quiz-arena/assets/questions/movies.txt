@@ -1,0 +1,16 @@
+Qui a réalisé 'Pulp Fiction' ?|Quentin Tarantino|Movies|2|150|Sorti en 1994
+Quel film a remporté l'Oscar du meilleur film en 1994 ?|Forrest Gump|Movies|3|200|6 Oscars
+Qui joue Iron Man dans les films Marvel ?|Robert Downey Jr|Movies|2|150|Depuis 2008
+Quel est le film le plus rentable de l'histoire ?|Avatar|Movies|3|200|2,9 milliards de dollars
+Qui a réalisé 'Inception' ?|Christopher Nolan|Movies|2|150|Sorti en 2010
+Quel film a la réplique 'Je suis ton père' ?|Star Wars V|Movies|2|150|L'Empire contre-attaque
+Qui a joué le Joker dans 'The Dark Knight' ?|Heath Ledger|Movies|2|150|Oscar posthume
+Quel est le premier film de Pixar ?|Toy Story|Movies|2|150|Sorti en 1995
+Qui a réalisé 'Parasite' ?|Bong Joon-ho|Movies|3|200|Palme d'or 2019
+Quel film a remporté le plus d'Oscars ?|Ben-Hur|Movies|4|300|11 Oscars en 1959
+Qui joue Jack dans 'Titanic' ?|Leonardo DiCaprio|Movies|1|100|Avec Kate Winslet
+Qui a réalisé 'Le Parrain' ?|Francis Ford Coppola|Movies|2|150|Sorti en 1972
+Quel film a la réplique 'Hasta la vista, baby' ?|Terminator 2|Movies|2|150|1991
+Qui a joué Forrest Gump ?|Tom Hanks|Movies|2|150|Oscar du meilleur acteur
+Qui a réalisé 'Jurassic Park' ?|Steven Spielberg|Movies|2|150|Sorti en 1993
+Qui joue Harry Potter ?|Daniel Radcliffe|Movies|1|100|8 films de 2001 à 2011

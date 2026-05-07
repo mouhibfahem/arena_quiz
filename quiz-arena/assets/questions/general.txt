@@ -1,0 +1,10 @@
+Quelle est la capitale de la France ?|Paris|General|1|100|Paris est la capitale depuis le 5ème siècle
+Combien font 2+2 ?|4|General|1|50|Mathématiques de base
+Qui a peint la Joconde ?|Léonard de Vinci|General|2|150|Peinte entre 1503 et 1519
+Quel est le plus grand océan du monde ?|Pacifique|General|2|150|Il couvre 165 millions de km²
+En quelle année a eu lieu la Révolution française ?|1789|General|3|200|Débutée le 14 juillet 1789
+Quel est le symbole chimique de l'or ?|Au|General|3|200|Du latin "aurum"
+Qui a écrit "Les Misérables" ?|Victor Hugo|General|2|150|Publié en 1862
+Quelle est la vitesse de la lumière ?|299792458|General|4|300|En mètres par seconde
+Quel est le plus grand mammifère ?|Baleine bleue|General|2|150|Elle peut atteindre 30 mètres
+Quelle planète est la plus proche du Soleil ?|Mercure|General|2|150|Distance moyenne: 58 millions de km
